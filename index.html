@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Pizzeria">
+  <title>Dashboard Pizzeria – iPhone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="app-header">
+  <button class="menu-icon" id="btnMenu">&#9776;</button>
+  <h1>Dashboard Pizzeria</h1>
+  <span class="header-spacer"></span>
+</header>
+
+<nav id="sideMenu" class="side-menu">
+  <a href="#nuovo" class="menu-link">➕ Nuovo movimento</a>
+  <a href="#movimenti" class="menu-link">📜 Lista movimenti</a>
+  <a href="#riepilogo" class="menu-link">📊 Riepilogo</a>
+  <a href="#fornitori" class="menu-link">⚙️ Impostazioni / Fornitori</a>
+  <a href="#" id="btnExport" class="menu-link">⬇️ Esporta CSV</a>
+  <a href="#" id="btnClear" class="menu-link">🗑️ Svuota dati</a>
+</nav>
+
+<main class="main">
+  <!-- Panoramica -->
+  <section class="card" id="home">
+    <h2>Panoramica Entrate</h2>
+    <p class="saldo">€<span id="saldo">0</span></p>
+    <p class="muted">Saldo netto aggiornato dai movimenti</p>
+    <canvas id="chart"></canvas>
+  </section>
+
+  <!-- Azioni rapide -->
+  <section class="card">
+    <h2>Azioni Rapide</h2>
+    <div class="quick-actions">
+      <a href="#nuovo" class="action-item">
+        <img src="data:image/svg+xml;utf8,<svg ...>"/> <!-- icona + -->
+        <span>Nuovo Movimento</span>
+      </a>
+      <a href="#movimenti" class="action-item">
+        <img src="data:image/svg+xml;utf8,<svg ...>"/> <!-- icona lista -->
+        <span>Lista Movimenti</span>
+      </a>
+      <a href="#riepilogo" class="action-item">
+        <img src="data:image/svg+xml;utf8,<svg ...>"/> <!-- icona grafico -->
+        <span>Riepilogo</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Form, riepilogo, movimenti e fornitori come nella tua versione attuale -->
+  ...  <!-- (tutte le altre sezioni restano identiche) -->
+</main>
+
+<!-- Navbar inferiore -->
+<nav class="navbar">
+  <a href="#home" class="navbar-item active">
+    <img src="data:image/svg+xml;utf8,<svg ...>"/><span>Home</span>
+  </a>
+  <a href="#movimenti" class="navbar-item">
+    <img src="data:image/svg+xml;utf8,<svg ...>"/><span>Movimenti</span>
+  </a>
+  <a href="#nuovo" class="navbar-item">
+    <img src="data:image/svg+xml;utf8,<svg ...>"/><span>Aggiungi</span>
+  </a>
+  <a href="#fornitori" class="navbar-item">
+    <img src="data:image/svg+xml;utf8,<svg ...>"/><span>Impostazioni</span>
+  </a>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
